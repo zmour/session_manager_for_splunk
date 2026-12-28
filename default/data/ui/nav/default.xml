@@ -1,0 +1,7 @@
+<nav search_view="search" color="#4F46E5">
+  <view name="overview" default="true" />
+  <view name="end_sessions" />
+  <view name="my_logins" />
+  <view name="guide" />
+  <view name="search" />
+</nav>

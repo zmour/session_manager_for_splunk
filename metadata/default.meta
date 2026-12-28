@@ -1,0 +1,12 @@
+[]
+access = read : [ * ], write : [ admin, sc_admin ]
+export = none
+
+[visualizations/flowmap]
+export = system
+
+[views]
+export = none
+
+[commands]
+export = none
